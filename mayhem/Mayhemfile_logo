@@ -1,0 +1,6 @@
+project: savantenvs/badge-maker
+target: logo
+cmds:
+  - cmd: /mayhem/logo
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,10 @@
+[package]
+name = "badge-maker-oracle"
+version = "0.0.0"
+publish = false
+edition = "2018"
+
+[dependencies.badge-maker]
+path = "../.."
+
+[workspace]
